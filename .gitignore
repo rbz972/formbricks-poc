@@ -1,0 +1,33 @@
+# Docker volumes
+data/
+postgres/
+redis/
+minio/
+
+# SAML connections (may contain sensitive data)
+saml-connection/
+
+# Environment files (if you create any custom ones)
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
